@@ -28,4 +28,4 @@ Aroma Cafetero, facilitando el mantenimiento, la trazabilidad y la escalabilidad
 - Git / GitHub
 
 ## 👥 Mantenimiento
-Equipo de Ingeniería – Aroma Cafetero
+Equipo de Ingeniería I+D – Aroma Cafetero
